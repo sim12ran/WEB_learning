@@ -1,0 +1,33 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	new file:   Api/ap.css
+#	new file:   Api/ap.html
+#	new file:   Api/ap.js
+#	new file:   clases and object/design.css
+#	new file:   clases and object/script.js
+#	renamed:    first.html -> clases and object/struct.html
+#	new file:   currency converter/curr.css
+#	new file:   currency converter/curr.html
+#	new file:   currency converter/curr.js
+#	new file:   currency converter/surceocde.js
+#	new file:   dom manipulation/dom.css
+#	new file:   dom manipulation/dom.html
+#	new file:   dom manipulation/dom.js
+#	deleted:    first.js
+#	new file:   script.js
+#	new file:   sou
+#	new file:   stone paper scissor game/design.css
+#	new file:   stone paper scissor game/script.js
+#	new file:   stone paper scissor game/structure.html
+#	new file:   structure.html
+#	new file:   style.css
+#	new file:   tic tae toe game/tic.css
+#	new file:   tic tae toe game/tic.html
+#	new file:   tic tae toe game/tic.js
+#
